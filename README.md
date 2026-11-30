@@ -57,3 +57,5 @@ Se implementa Q-learning en un entorno tipo Cliff Walking, donde el agente apren
 **Objetivo:** Implementar un sistema de razonamiento lógico.
 
 Se desarrolla un motor de inferencia para resolver el problema de acceso nocturno a una biblioteca, utilizando una base de hechos y reglas en YAML, junto con encadenamiento hacia adelante y hacia atrás.
+
+### [Proyecto Final]
