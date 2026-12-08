@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+streamlit==1.68.0
+chromadb==1.5.9
+google-genai==3.7.0
+python-dotenv==1.2.4
+httpx==0.29.0
+pypdf==7.2.0
+python-multipart==0.0.34
